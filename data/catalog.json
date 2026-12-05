@@ -1,0 +1,1935 @@
+{
+  "version": 1,
+  "generated": "2026-12-05T11:06:56Z",
+  "categories": [
+    {
+      "id": "mengxue",
+      "title": "蒙学",
+      "title_ru": "Основы"
+    },
+    {
+      "id": "shige",
+      "title": "诗歌",
+      "title_ru": "Поэзия"
+    },
+    {
+      "id": "sanwen",
+      "title": "散文",
+      "title_ru": "Проза"
+    },
+    {
+      "id": "xiaoshuo",
+      "title": "小说",
+      "title_ru": "Романы"
+    },
+    {
+      "id": "zhexue",
+      "title": "哲学",
+      "title_ru": "Философия"
+    },
+    {
+      "id": "xiandai",
+      "title": "现代",
+      "title_ru": "Новая литература"
+    },
+    {
+      "id": "shishu",
+      "title": "史书",
+      "title_ru": "История"
+    },
+    {
+      "id": "fojing",
+      "title": "佛经",
+      "title_ru": "Буддизм"
+    },
+    {
+      "id": "daojiao",
+      "title": "道教",
+      "title_ru": "Даосизм"
+    }
+  ],
+  "texts": [
+    {
+      "id": "sanzijing",
+      "category": "mengxue",
+      "title": "重订三字经",
+      "title_ru": "Троесловие",
+      "author": "王应麟 / 章太炎",
+      "author_ru": "Ван Инлинь / Чжан Тайянь",
+      "dynasty": "南宋 / 1932",
+      "description_ru": "Классический детский учебник: строки по три иероглифа об основах истории, культуры и морали. Версия, отредактированная Чжан Тайянем.",
+      "source": "https://zh.wikisource.org/wiki/%E9%87%8D%E8%A8%82%E4%B8%89%E5%AD%97%E7%B6%93",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "三字经",
+          "file": "texts/sanzijing/001.json",
+          "chars": 1595
+        }
+      ],
+      "chapter_count": 1,
+      "chars": 1595,
+      "title_en": ""
+    },
+    {
+      "id": "qianjiashi",
+      "category": "shige",
+      "title": "千家诗",
+      "title_ru": "Стихи тысячи поэтов",
+      "author": "刘克庄 / 谢枋得 / 王相",
+      "author_ru": "Лю Кэчжуан / Се Фандэ / Ван Сян",
+      "dynasty": "南宋 — 明",
+      "description_ru": "Популярная антология из четырёх томов: около двухсот стихов эпох Тан и Сун, от простых четверостиший до регулярованных стихов.",
+      "source": "https://zh.wikisource.org/wiki/%E5%8D%83%E5%AE%B6%E8%AF%97",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "卷一 · 五言绝句",
+          "file": "texts/qianjiashi/001.json",
+          "chars": 952
+        },
+        {
+          "id": "002",
+          "title": "卷二 · 五言律诗",
+          "file": "texts/qianjiashi/002.json",
+          "chars": 1326
+        },
+        {
+          "id": "003",
+          "title": "卷三 · 七言绝句",
+          "file": "texts/qianjiashi/003.json",
+          "chars": 2910
+        },
+        {
+          "id": "004",
+          "title": "卷四 · 七言律诗",
+          "file": "texts/qianjiashi/004.json",
+          "chars": 2910
+        }
+      ],
+      "chapter_count": 4,
+      "chars": 8098,
+      "title_en": ""
+    },
+    {
+      "id": "yueyanglouji",
+      "category": "sanwen",
+      "title": "岳阳楼记",
+      "title_ru": "Записки о башне Юэян",
+      "author": "范仲淹",
+      "author_ru": "Фань Чжунъянь",
+      "dynasty": "北宋",
+      "description_ru": "Знаменитое эссе 1046 года о башне Юэян, в котором Фань Чжунъянь формулирует идеал «печалиться раньше всех в Поднебесной».",
+      "source": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "岳阳楼记",
+          "file": "texts/yueyanglouji/001.json",
+          "chars": 368
+        }
+      ],
+      "chapter_count": 1,
+      "chars": 368,
+      "title_en": ""
+    },
+    {
+      "id": "hongloumeng",
+      "category": "xiaoshuo",
+      "title": "红楼梦",
+      "title_ru": "Сон в красном тереме",
+      "author": "曹雪芹 / 高鹗",
+      "author_ru": "Цао Сюэцинь / Гао Э",
+      "dynasty": "清",
+      "description_ru": "Один из четырёх великих романов: история семьи Цзя и трагическая любовь Цзя Баоюя и Линь Дайюй. 120 глав.",
+      "source": "https://zh.wikisource.org/wiki/%E7%BA%A2%E6%A5%BC%E6%A2%A6",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "第一回　甄士隐梦幻识通灵　贾雨村风尘怀闺秀",
+          "file": "texts/hongloumeng/001.json",
+          "chars": 6715
+        },
+        {
+          "id": "002",
+          "title": "第二回　贾夫人仙逝扬州城　冷子兴演说荣国府",
+          "file": "texts/hongloumeng/002.json",
+          "chars": 5047
+        },
+        {
+          "id": "003",
+          "title": "第三回　金陵城起复贾雨村　荣国府收养林黛玉",
+          "file": "texts/hongloumeng/003.json",
+          "chars": 7247
+        },
+        {
+          "id": "004",
+          "title": "第四回　薄命女偏逢薄命郎　葫芦僧乱判葫芦案",
+          "file": "texts/hongloumeng/004.json",
+          "chars": 5030
+        },
+        {
+          "id": "005",
+          "title": "第五回　开生面梦演红楼梦　立新场情传幻境情",
+          "file": "texts/hongloumeng/005.json",
+          "chars": 6247
+        },
+        {
+          "id": "006",
+          "title": "第六回　贾宝玉初试云雨情　刘姥姥一进荣国府",
+          "file": "texts/hongloumeng/006.json",
+          "chars": 6273
+        },
+        {
+          "id": "007",
+          "title": "第七回　送宫花周瑞叹英莲　谈肄业秦钟结宝玉",
+          "file": "texts/hongloumeng/007.json",
+          "chars": 6246
+        },
+        {
+          "id": "008",
+          "title": "第八回　薛宝钗小恙梨香院　贾宝玉大醉绛芸轩",
+          "file": "texts/hongloumeng/008.json",
+          "chars": 5438
+        },
+        {
+          "id": "009",
+          "title": "第九回　恋风流情友入家塾　起嫌疑顽童闹学堂",
+          "file": "texts/hongloumeng/009.json",
+          "chars": 4782
+        },
+        {
+          "id": "010",
+          "title": "第十回　金寡妇贪利权受辱　张太医论病细穷源",
+          "file": "texts/hongloumeng/010.json",
+          "chars": 4359
+        },
+        {
+          "id": "011",
+          "title": "第十一回　庆寿辰宁府排家宴　见熙凤贾瑞起淫心",
+          "file": "texts/hongloumeng/011.json",
+          "chars": 4906
+        },
+        {
+          "id": "012",
+          "title": "第十二回　王熙凤毒设相思局　贾天祥正照风月鉴",
+          "file": "texts/hongloumeng/012.json",
+          "chars": 3511
+        },
+        {
+          "id": "013",
+          "title": "第十三回　秦可卿死封龙禁尉　王熙凤协理宁国府",
+          "file": "texts/hongloumeng/013.json",
+          "chars": 4313
+        },
+        {
+          "id": "014",
+          "title": "第十四回　林如海捐馆扬州城　贾宝玉路谒北静王",
+          "file": "texts/hongloumeng/014.json",
+          "chars": 4665
+        },
+        {
+          "id": "015",
+          "title": "第十五回　王凤姐弄权铁槛寺　秦鲸卿得趣馒头庵",
+          "file": "texts/hongloumeng/015.json",
+          "chars": 4235
+        },
+        {
+          "id": "016",
+          "title": "第十六回　贾元春才选凤藻宫　秦鲸卿夭逝黄泉路",
+          "file": "texts/hongloumeng/016.json",
+          "chars": 6374
+        },
+        {
+          "id": "017",
+          "title": "第十七回　会芳园试才题对额　贾宝玉机敏动诸宾",
+          "file": "texts/hongloumeng/017.json",
+          "chars": 6189
+        },
+        {
+          "id": "018",
+          "title": "第十八回　林黛玉误剪香囊袋　贾元春归省庆元宵",
+          "file": "texts/hongloumeng/018.json",
+          "chars": 6997
+        },
+        {
+          "id": "019",
+          "title": "第十九回　情切切良宵花解语　意绵绵静日玉生香",
+          "file": "texts/hongloumeng/019.json",
+          "chars": 7546
+        },
+        {
+          "id": "020",
+          "title": "第二十回 王熙凤正言弹妒意　林黛玉俏语谑娇音",
+          "file": "texts/hongloumeng/020.json",
+          "chars": 4360
+        },
+        {
+          "id": "021",
+          "title": "第二十一回　贤袭人娇嗔箴宝玉　俏平儿软语救贾琏",
+          "file": "texts/hongloumeng/021.json",
+          "chars": 4926
+        },
+        {
+          "id": "022",
+          "title": "第二十二回　听曲文宝玉悟禅机　制灯迷贾政悲谶语",
+          "file": "texts/hongloumeng/022.json",
+          "chars": 5724
+        },
+        {
+          "id": "023",
+          "title": "第二十三回　西厢记妙词通戏语　牡丹亭艳曲警芳心",
+          "file": "texts/hongloumeng/023.json",
+          "chars": 4532
+        },
+        {
+          "id": "024",
+          "title": "第二十四回　醉金刚轻财尚义侠　痴女儿遗帕惹相思",
+          "file": "texts/hongloumeng/024.json",
+          "chars": 6920
+        },
+        {
+          "id": "025",
+          "title": "第二十五回　魇魔法姊弟逢五鬼　红楼梦通灵遇双真",
+          "file": "texts/hongloumeng/025.json",
+          "chars": 6912
+        },
+        {
+          "id": "026",
+          "title": "第二十六回　蜂腰桥设言传心事　潇湘馆春困发幽情",
+          "file": "texts/hongloumeng/026.json",
+          "chars": 6016
+        },
+        {
+          "id": "027",
+          "title": "第二十七回　滴翠亭杨妃戏彩蝶　埋香冢飞燕泣残红",
+          "file": "texts/hongloumeng/027.json",
+          "chars": 5317
+        },
+        {
+          "id": "028",
+          "title": "第二十八回　蒋玉菡情赠茜香罗　薛宝钗羞笼红麝串",
+          "file": "texts/hongloumeng/028.json",
+          "chars": 7719
+        },
+        {
+          "id": "029",
+          "title": "第二十九回　享福人福深还祷福　痴情女情重愈斟情",
+          "file": "texts/hongloumeng/029.json",
+          "chars": 7222
+        },
+        {
+          "id": "030",
+          "title": "第三十回　宝钗借扇机带双敲　龄官划蔷痴及局外",
+          "file": "texts/hongloumeng/030.json",
+          "chars": 4839
+        },
+        {
+          "id": "031",
+          "title": "第三十一回　撕扇子作千金一笑　因麒麟伏白首双星",
+          "file": "texts/hongloumeng/031.json",
+          "chars": 5905
+        },
+        {
+          "id": "032",
+          "title": "第三十二回　诉肺腑心迷活宝玉　含耻辱情烈死金钏",
+          "file": "texts/hongloumeng/032.json",
+          "chars": 4860
+        },
+        {
+          "id": "033",
+          "title": "第三十三回　手足耽耽小动唇舌　不肖种种大承笞挞",
+          "file": "texts/hongloumeng/033.json",
+          "chars": 4041
+        },
+        {
+          "id": "034",
+          "title": "第三十四回　情中情因情感妹妹　错里错以错劝哥哥",
+          "file": "texts/hongloumeng/034.json",
+          "chars": 6122
+        },
+        {
+          "id": "035",
+          "title": "第三十五回　白玉钏亲尝莲叶羹　黄金莺巧结梅花络",
+          "file": "texts/hongloumeng/035.json",
+          "chars": 6577
+        },
+        {
+          "id": "036",
+          "title": "第三十六回　绣鸳鸯梦兆绛芸轩　识分定情悟梨香院",
+          "file": "texts/hongloumeng/036.json",
+          "chars": 5706
+        },
+        {
+          "id": "037",
+          "title": "第三十七回　秋爽斋偶结海棠社　蘅芜苑夜拟菊花题",
+          "file": "texts/hongloumeng/037.json",
+          "chars": 7462
+        },
+        {
+          "id": "038",
+          "title": "第三十八回　林潇湘魁夺菊花诗　薛蘅芜讽和螃蟹咏",
+          "file": "texts/hongloumeng/038.json",
+          "chars": 4554
+        },
+        {
+          "id": "039",
+          "title": "第三十九回　村老妪谎谈承色笑　痴情子实意觅踪迹",
+          "file": "texts/hongloumeng/039.json",
+          "chars": 5237
+        },
+        {
+          "id": "040",
+          "title": "第四十回　史太君两宴大观园　金鸳鸯三宣牙牌令",
+          "file": "texts/hongloumeng/040.json",
+          "chars": 7730
+        },
+        {
+          "id": "041",
+          "title": "第四十一回　贾宝玉品茶拢翠庵　刘姥姥醉卧怡红院",
+          "file": "texts/hongloumeng/041.json",
+          "chars": 5472
+        },
+        {
+          "id": "042",
+          "title": "第四十二回　蘅芜君兰言解疑语　潇湘子雅谑补馀香",
+          "file": "texts/hongloumeng/042.json",
+          "chars": 6312
+        },
+        {
+          "id": "043",
+          "title": "第四十三回　闲取乐偶攒金庆寿　不了情暂撮土为香",
+          "file": "texts/hongloumeng/043.json",
+          "chars": 5566
+        },
+        {
+          "id": "044",
+          "title": "第四十四回　变生不测凤姐泼醋　喜出望外平儿理妆",
+          "file": "texts/hongloumeng/044.json",
+          "chars": 5619
+        },
+        {
+          "id": "045",
+          "title": "第四十五回　金兰契互剖金兰语　风雨夕闷制风雨词",
+          "file": "texts/hongloumeng/045.json",
+          "chars": 6493
+        },
+        {
+          "id": "046",
+          "title": "第四十六回　尴尬人难免尴尬事　鸳鸯女誓绝鸳鸯偶",
+          "file": "texts/hongloumeng/046.json",
+          "chars": 6909
+        },
+        {
+          "id": "047",
+          "title": "第四十七回　呆霸王调情遭苦打　冷郎君惧祸走他乡",
+          "file": "texts/hongloumeng/047.json",
+          "chars": 6070
+        },
+        {
+          "id": "048",
+          "title": "第四十八回　滥情人情误思游艺　慕雅女雅集苦吟诗",
+          "file": "texts/hongloumeng/048.json",
+          "chars": 5537
+        },
+        {
+          "id": "049",
+          "title": "第四十九回　琉璃世界白雪红梅　脂粉香娃割腥啖膻",
+          "file": "texts/hongloumeng/049.json",
+          "chars": 6153
+        },
+        {
+          "id": "050",
+          "title": "红楼梦",
+          "file": "texts/hongloumeng/050.json",
+          "chars": 5588
+        },
+        {
+          "id": "051",
+          "title": "第五十一回　薛小妹新编怀古诗　胡庸医乱用虎狼药",
+          "file": "texts/hongloumeng/051.json",
+          "chars": 5753
+        },
+        {
+          "id": "052",
+          "title": "第五十二回　俏平儿情掩虾须镯　勇晴雯病补雀金裘",
+          "file": "texts/hongloumeng/052.json",
+          "chars": 6881
+        },
+        {
+          "id": "053",
+          "title": "第五十三回　宁国府除夕祭宗祠　荣国府元宵开夜宴",
+          "file": "texts/hongloumeng/053.json",
+          "chars": 6927
+        },
+        {
+          "id": "054",
+          "title": "第五十四回　史太君破陈腐旧套　王熙凤效戏彩斑衣",
+          "file": "texts/hongloumeng/054.json",
+          "chars": 7280
+        },
+        {
+          "id": "055",
+          "title": "第五十五回　辱亲女愚妾争闲气　欺幼主刁奴蓄险心",
+          "file": "texts/hongloumeng/055.json",
+          "chars": 6924
+        },
+        {
+          "id": "056",
+          "title": "第五十六回　敏探春兴利除宿弊　识宝钗小惠全大体",
+          "file": "texts/hongloumeng/056.json",
+          "chars": 7366
+        },
+        {
+          "id": "057",
+          "title": "第五十七回　慧紫鹃情辞试莽玉　慈姨妈爱语慰痴颦",
+          "file": "texts/hongloumeng/057.json",
+          "chars": 9390
+        },
+        {
+          "id": "058",
+          "title": "第五十八回　杏子阴假凤泣虚凰　茜纱窗真情揆痴理",
+          "file": "texts/hongloumeng/058.json",
+          "chars": 5916
+        },
+        {
+          "id": "059",
+          "title": "第五十九回　柳叶渚边嗔莺吒燕　绛芸轩里召将飞符",
+          "file": "texts/hongloumeng/059.json",
+          "chars": 4213
+        },
+        {
+          "id": "060",
+          "title": "第六十回　茉莉粉替去蔷薇硝　玫瑰露引来茯苓霜",
+          "file": "texts/hongloumeng/060.json",
+          "chars": 6291
+        },
+        {
+          "id": "061",
+          "title": "第六十一回　投鼠忌器宝玉瞒赃　判冤决狱平儿行权",
+          "file": "texts/hongloumeng/061.json",
+          "chars": 5599
+        },
+        {
+          "id": "062",
+          "title": "第六十二回　憨湘云醉眠芍药裀　呆香菱情解石榴裙",
+          "file": "texts/hongloumeng/062.json",
+          "chars": 9845
+        },
+        {
+          "id": "063",
+          "title": "第六十三回　寿怡红群芳开夜宴　死金丹独艳理亲丧",
+          "file": "texts/hongloumeng/063.json",
+          "chars": 9209
+        },
+        {
+          "id": "064",
+          "title": "第六十四回　幽淑女悲题五美吟　浪荡子情遗九龙珮",
+          "file": "texts/hongloumeng/064.json",
+          "chars": 8263
+        },
+        {
+          "id": "065",
+          "title": "第六十五回　贾二舍偷娶尤二姨　尤三姐思嫁柳二郎",
+          "file": "texts/hongloumeng/065.json",
+          "chars": 5822
+        },
+        {
+          "id": "066",
+          "title": "第六十六回　情小妹耻情归地府　冷二郎一冷入空门",
+          "file": "texts/hongloumeng/066.json",
+          "chars": 4257
+        },
+        {
+          "id": "067",
+          "title": "第六十七回　见土仪颦卿思故里　闻秘事凤姐讯家童",
+          "file": "texts/hongloumeng/067.json",
+          "chars": 7689
+        },
+        {
+          "id": "068",
+          "title": "第六十八回　苦尤娘赚入大观园　酸凤姐大闹宁国府",
+          "file": "texts/hongloumeng/068.json",
+          "chars": 6335
+        },
+        {
+          "id": "069",
+          "title": "第六十九回　弄小巧用借剑杀人　觉大限吞生金自逝",
+          "file": "texts/hongloumeng/069.json",
+          "chars": 6091
+        },
+        {
+          "id": "070",
+          "title": "第七十回　林黛玉重建桃花社　史湘云偶填柳絮词",
+          "file": "texts/hongloumeng/070.json",
+          "chars": 5296
+        },
+        {
+          "id": "071",
+          "title": "第七十一回　嫌隙人有心生嫌隙　鸳鸯女无意遇鸳鸯",
+          "file": "texts/hongloumeng/071.json",
+          "chars": 7634
+        },
+        {
+          "id": "072",
+          "title": "第七十二回　王熙凤恃强羞说病　来旺妇倚势霸成亲",
+          "file": "texts/hongloumeng/072.json",
+          "chars": 6334
+        },
+        {
+          "id": "073",
+          "title": "第七十三回　痴丫头误拾绣春囊　懦小姐不问累金凤",
+          "file": "texts/hongloumeng/073.json",
+          "chars": 6334
+        },
+        {
+          "id": "074",
+          "title": "第七十四回　惑奸谗抄拣大观园　矢孤介杜绝宁国府",
+          "file": "texts/hongloumeng/074.json",
+          "chars": 9362
+        },
+        {
+          "id": "075",
+          "title": "第七十五回　开夜宴异兆发悲音　赏中秋新词得佳谶",
+          "file": "texts/hongloumeng/075.json",
+          "chars": 7995
+        },
+        {
+          "id": "076",
+          "title": "第七十六回　凸碧堂品笛感凄清　凹晶馆联诗悲寂寞",
+          "file": "texts/hongloumeng/076.json",
+          "chars": 6137
+        },
+        {
+          "id": "077",
+          "title": "第七十七回　俏丫鬟抱屈夭风流　美优伶斩情归水月",
+          "file": "texts/hongloumeng/077.json",
+          "chars": 8989
+        },
+        {
+          "id": "078",
+          "title": "第七十八回　老学士闲征姽婳词　痴公子杜撰芙蓉诔",
+          "file": "texts/hongloumeng/078.json",
+          "chars": 8998
+        },
+        {
+          "id": "079",
+          "title": "第七十九回　薛文龙悔娶河东狮　贾迎春误嫁中山狼",
+          "file": "texts/hongloumeng/079.json",
+          "chars": 4065
+        },
+        {
+          "id": "080",
+          "title": "第八十回　懦弱迎春肠回九曲　姣怯香菱病入膏肓",
+          "file": "texts/hongloumeng/080.json",
+          "chars": 5778
+        },
+        {
+          "id": "081",
+          "title": "第八十一回　占旺相四美钓游鱼　奉严词两番入家塾",
+          "file": "texts/hongloumeng/081.json",
+          "chars": 5813
+        },
+        {
+          "id": "082",
+          "title": "第八十二回　老学究讲义警顽心　病潇湘痴魂惊恶梦",
+          "file": "texts/hongloumeng/082.json",
+          "chars": 6968
+        },
+        {
+          "id": "083",
+          "title": "第八十三回　省宫闱贾元妃染恙　闹闺阃薛宝钗吞声",
+          "file": "texts/hongloumeng/083.json",
+          "chars": 6789
+        },
+        {
+          "id": "084",
+          "title": "第八十四回　试文字宝玉始提亲　探惊风贾环重结怨",
+          "file": "texts/hongloumeng/084.json",
+          "chars": 6399
+        },
+        {
+          "id": "085",
+          "title": "第八十五回　贾存周报升郎中任　薛文起复惹放流刑",
+          "file": "texts/hongloumeng/085.json",
+          "chars": 6694
+        },
+        {
+          "id": "086",
+          "title": "第八十六回　受私贿老官翻案牍　寄闲情淑女解琴书",
+          "file": "texts/hongloumeng/086.json",
+          "chars": 5589
+        },
+        {
+          "id": "087",
+          "title": "第八十七回　感深秋抚琴悲往事　坐禅寂走火入邪魔",
+          "file": "texts/hongloumeng/087.json",
+          "chars": 5470
+        },
+        {
+          "id": "088",
+          "title": "第八十八回　博庭欢宝玉赞孤儿　正家法贾珍鞭悍仆",
+          "file": "texts/hongloumeng/088.json",
+          "chars": 5611
+        },
+        {
+          "id": "089",
+          "title": "第八十九回　人亡物在公子填词　蛇影杯弓颦卿绝粒",
+          "file": "texts/hongloumeng/089.json",
+          "chars": 4978
+        },
+        {
+          "id": "090",
+          "title": "第九十回　失绵衣贫女耐嗷嘈　送果品小郎惊叵测",
+          "file": "texts/hongloumeng/090.json",
+          "chars": 5229
+        },
+        {
+          "id": "091",
+          "title": "第九十一回　纵淫心宝蟾工设计　布疑阵宝玉妄谈禅",
+          "file": "texts/hongloumeng/091.json",
+          "chars": 4504
+        },
+        {
+          "id": "092",
+          "title": "第九十二回　评女传巧姐慕贤良　玩母珠贾政参聚散",
+          "file": "texts/hongloumeng/092.json",
+          "chars": 5836
+        },
+        {
+          "id": "093",
+          "title": "第九十三回　甄家仆投靠贾家门　水月庵掀翻风月案",
+          "file": "texts/hongloumeng/093.json",
+          "chars": 5415
+        },
+        {
+          "id": "094",
+          "title": "第九十四回　宴海棠贾母赏花妖　失宝玉通灵知奇祸",
+          "file": "texts/hongloumeng/094.json",
+          "chars": 6933
+        },
+        {
+          "id": "095",
+          "title": "第九十五回　因讹成实元妃薨逝　以假混真宝玉疯颠",
+          "file": "texts/hongloumeng/095.json",
+          "chars": 5565
+        },
+        {
+          "id": "096",
+          "title": "第九十六回　瞒消息凤姐设奇谋　泄机关颦儿迷本性",
+          "file": "texts/hongloumeng/096.json",
+          "chars": 5718
+        },
+        {
+          "id": "097",
+          "title": "第九十七回　林黛玉焚稿断痴情　薛宝钗出闺成大礼",
+          "file": "texts/hongloumeng/097.json",
+          "chars": 8374
+        },
+        {
+          "id": "098",
+          "title": "第九十八回　苦绛珠魂归离恨天　病神瑛泪洒相思地",
+          "file": "texts/hongloumeng/098.json",
+          "chars": 4998
+        },
+        {
+          "id": "099",
+          "title": "第九十九回　守官箴恶奴同破例　阅邸报老舅自担惊",
+          "file": "texts/hongloumeng/099.json",
+          "chars": 5069
+        },
+        {
+          "id": "100",
+          "title": "第一零零回　破好事香菱结深恨　悲远嫁宝玉感离情",
+          "file": "texts/hongloumeng/100.json",
+          "chars": 4843
+        },
+        {
+          "id": "101",
+          "title": "第一零一回　大观园月夜感幽魂　散花寺神签惊异兆",
+          "file": "texts/hongloumeng/101.json",
+          "chars": 6747
+        },
+        {
+          "id": "102",
+          "title": "第一零二回　宁国府骨肉病灾襟　大观园符水驱妖孽",
+          "file": "texts/hongloumeng/102.json",
+          "chars": 4184
+        },
+        {
+          "id": "103",
+          "title": "第一零三回　施毒计金桂自焚身　昧真禅雨村空遇旧",
+          "file": "texts/hongloumeng/103.json",
+          "chars": 5818
+        },
+        {
+          "id": "104",
+          "title": "第一零四回　醉金刚小鳅生大浪　痴公子馀痛触前情",
+          "file": "texts/hongloumeng/104.json",
+          "chars": 5241
+        },
+        {
+          "id": "105",
+          "title": "第一零五回　锦衣军查抄宁国府　骢马使弹劾平安州",
+          "file": "texts/hongloumeng/105.json",
+          "chars": 4544
+        },
+        {
+          "id": "106",
+          "title": "第一零六回　王熙凤致祸抱羞惭　贾太君祷天消祸患",
+          "file": "texts/hongloumeng/106.json",
+          "chars": 4922
+        },
+        {
+          "id": "107",
+          "title": "第一零七回　散馀资贾母明大义　复世职政老沐天恩",
+          "file": "texts/hongloumeng/107.json",
+          "chars": 5364
+        },
+        {
+          "id": "108",
+          "title": "第一零八回　强欢笑蘅芜庆生辰　死缠绵潇湘闻鬼哭",
+          "file": "texts/hongloumeng/108.json",
+          "chars": 5850
+        },
+        {
+          "id": "109",
+          "title": "第一零九回　候芳魂五儿承错爱　还孽债迎女返真元",
+          "file": "texts/hongloumeng/109.json",
+          "chars": 7683
+        },
+        {
+          "id": "110",
+          "title": "第一一零回　史太君寿终归地府　王凤姐力诎失人心",
+          "file": "texts/hongloumeng/110.json",
+          "chars": 5759
+        },
+        {
+          "id": "111",
+          "title": "第一一一回　鸳鸯女殉主登太虚　狗彘奴欺天招伙盗",
+          "file": "texts/hongloumeng/111.json",
+          "chars": 6178
+        },
+        {
+          "id": "112",
+          "title": "第一一二回　活冤孽妙尼遭大劫　死仇仇赵妾赴冥曹",
+          "file": "texts/hongloumeng/112.json",
+          "chars": 5906
+        },
+        {
+          "id": "113",
+          "title": "第一一三回　忏宿冤凤姐托村妪　释旧憾情婢感痴郎",
+          "file": "texts/hongloumeng/113.json",
+          "chars": 5842
+        },
+        {
+          "id": "114",
+          "title": "第一一四回　王熙凤历幻返金陵　甄应嘉蒙恩还玉阙",
+          "file": "texts/hongloumeng/114.json",
+          "chars": 4214
+        },
+        {
+          "id": "115",
+          "title": "第一一五回　惑偏私惜春矢素志　证同类宝玉失相知",
+          "file": "texts/hongloumeng/115.json",
+          "chars": 5846
+        },
+        {
+          "id": "116",
+          "title": "第一一六回　得通灵幻境悟仙缘　送慈柩故乡全孝道",
+          "file": "texts/hongloumeng/116.json",
+          "chars": 5764
+        },
+        {
+          "id": "117",
+          "title": "第一一七回　阻超凡佳人双护玉　欣聚党恶子独承家",
+          "file": "texts/hongloumeng/117.json",
+          "chars": 6424
+        },
+        {
+          "id": "118",
+          "title": "第一一八回　记微嫌舅兄欺弱女　惊谜语妻妾谏痴人",
+          "file": "texts/hongloumeng/118.json",
+          "chars": 6416
+        },
+        {
+          "id": "119",
+          "title": "第一一九回　中乡魁宝玉却尘缘　沐皇恩贾家延世泽",
+          "file": "texts/hongloumeng/119.json",
+          "chars": 8081
+        },
+        {
+          "id": "120",
+          "title": "第一二零回　甄士隐详说太虚情　贾雨村归结红楼梦",
+          "file": "texts/hongloumeng/120.json",
+          "chars": 6588
+        }
+      ],
+      "chapter_count": 120,
+      "chars": 729659,
+      "title_en": ""
+    },
+    {
+      "id": "lunyu",
+      "category": "zhexue",
+      "title": "论语",
+      "title_ru": "Беседы и суждения",
+      "author": "孔子及弟子",
+      "author_ru": "Конфуций и ученики",
+      "dynasty": "春秋",
+      "description_ru": "Записи бесед Конфуция и его учеников: этика, управление, обучение и самосовершенствование. 20 глав.",
+      "source": "https://zh.wikisource.org/wiki/%E8%AE%BA%E8%AF%AD",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "学而第一",
+          "file": "texts/lunyu/001.json",
+          "chars": 494
+        },
+        {
+          "id": "002",
+          "title": "为政第二",
+          "file": "texts/lunyu/002.json",
+          "chars": 577
+        },
+        {
+          "id": "003",
+          "title": "八佾第三",
+          "file": "texts/lunyu/003.json",
+          "chars": 689
+        },
+        {
+          "id": "004",
+          "title": "里仁第四",
+          "file": "texts/lunyu/004.json",
+          "chars": 502
+        },
+        {
+          "id": "005",
+          "title": "公冶长第五",
+          "file": "texts/lunyu/005.json",
+          "chars": 868
+        },
+        {
+          "id": "006",
+          "title": "雍也第六",
+          "file": "texts/lunyu/006.json",
+          "chars": 815
+        },
+        {
+          "id": "007",
+          "title": "述而第七",
+          "file": "texts/lunyu/007.json",
+          "chars": 874
+        },
+        {
+          "id": "008",
+          "title": "泰伯第八",
+          "file": "texts/lunyu/008.json",
+          "chars": 614
+        },
+        {
+          "id": "009",
+          "title": "子罕第九",
+          "file": "texts/lunyu/009.json",
+          "chars": 806
+        },
+        {
+          "id": "010",
+          "title": "乡党第十",
+          "file": "texts/lunyu/010.json",
+          "chars": 641
+        },
+        {
+          "id": "011",
+          "title": "先进第十一",
+          "file": "texts/lunyu/011.json",
+          "chars": 1054
+        },
+        {
+          "id": "012",
+          "title": "颜渊第十二",
+          "file": "texts/lunyu/012.json",
+          "chars": 992
+        },
+        {
+          "id": "013",
+          "title": "子路第十三",
+          "file": "texts/lunyu/013.json",
+          "chars": 1035
+        },
+        {
+          "id": "014",
+          "title": "宪问第十四",
+          "file": "texts/lunyu/014.json",
+          "chars": 1339
+        },
+        {
+          "id": "015",
+          "title": "卫灵公第十五",
+          "file": "texts/lunyu/015.json",
+          "chars": 905
+        },
+        {
+          "id": "016",
+          "title": "季氏第十六",
+          "file": "texts/lunyu/016.json",
+          "chars": 871
+        },
+        {
+          "id": "017",
+          "title": "阳货第十七",
+          "file": "texts/lunyu/017.json",
+          "chars": 1020
+        },
+        {
+          "id": "018",
+          "title": "微子第十八",
+          "file": "texts/lunyu/018.json",
+          "chars": 618
+        },
+        {
+          "id": "019",
+          "title": "子张第十九",
+          "file": "texts/lunyu/019.json",
+          "chars": 842
+        },
+        {
+          "id": "020",
+          "title": "尧曰第二十",
+          "file": "texts/lunyu/020.json",
+          "chars": 368
+        }
+      ],
+      "chapter_count": 20,
+      "chars": 15924,
+      "title_en": ""
+    },
+    {
+      "id": "beiying",
+      "category": "xiandai",
+      "title": "背影",
+      "title_ru": "Спина отца",
+      "author": "朱自清",
+      "author_ru": "Чжу Цзыцин",
+      "dynasty": "民国",
+      "description_ru": "Очерк 1925 года об отце и прощании на вокзале — один из самых известных текстов современной китайской прозы.",
+      "source": "https://zh.wikisource.org/wiki/%E8%83%8C%E5%BD%B1",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "背影",
+          "file": "texts/beiying/001.json",
+          "chars": 1141
+        }
+      ],
+      "chapter_count": 1,
+      "chars": 1141,
+      "title_en": ""
+    },
+    {
+      "id": "shiji",
+      "category": "shishu",
+      "title": "史记 (维基文库点校本)",
+      "title_ru": "Исторические записки",
+      "author": "司马迁",
+      "author_ru": "Сыма Цянь",
+      "dynasty": "西漢",
+      "description_ru": "«Исторические записки» Сыма Цяня: 130 глав, от мифических императоров до эпохи Хань. Издание с пунктуацией и сверкой по Wikisource.",
+      "source": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%AE%B0_%28%E7%BB%B4%E5%9F%BA%E6%96%87%E5%BA%93%E7%82%B9%E6%A0%A1%E6%9C%AC%29",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "卷一 五帝本纪第一",
+          "file": "texts/shiji/001.json",
+          "chars": 3659
+        },
+        {
+          "id": "002",
+          "title": "卷二 夏本纪第二",
+          "file": "texts/shiji/002.json",
+          "chars": 3209
+        },
+        {
+          "id": "003",
+          "title": "卷三 殷本纪 第三",
+          "file": "texts/shiji/003.json",
+          "chars": 2896
+        },
+        {
+          "id": "004",
+          "title": "卷四 周本纪 第四",
+          "file": "texts/shiji/004.json",
+          "chars": 8522
+        },
+        {
+          "id": "005",
+          "title": "卷五 秦本纪 第五",
+          "file": "texts/shiji/005.json",
+          "chars": 8579
+        },
+        {
+          "id": "006",
+          "title": "卷六 秦始皇本纪 第六",
+          "file": "texts/shiji/006.json",
+          "chars": 9988
+        },
+        {
+          "id": "007",
+          "title": "卷七 项羽本纪 第七",
+          "file": "texts/shiji/007.json",
+          "chars": 9085
+        },
+        {
+          "id": "008",
+          "title": "卷八 高祖本纪 第八",
+          "file": "texts/shiji/008.json",
+          "chars": 9548
+        },
+        {
+          "id": "009",
+          "title": "卷九 吕太后本纪 第九",
+          "file": "texts/shiji/009.json",
+          "chars": 4495
+        },
+        {
+          "id": "010",
+          "title": "卷十 孝文本纪 第十",
+          "file": "texts/shiji/010.json",
+          "chars": 5627
+        },
+        {
+          "id": "011",
+          "title": "卷十一 孝景本纪 第十一",
+          "file": "texts/shiji/011.json",
+          "chars": 1405
+        },
+        {
+          "id": "012",
+          "title": "卷十二 孝武本纪 第十二",
+          "file": "texts/shiji/012.json",
+          "chars": 6543
+        },
+        {
+          "id": "013",
+          "title": "卷十三 三代世表 第一",
+          "file": "texts/shiji/013.json",
+          "chars": 1250
+        },
+        {
+          "id": "014",
+          "title": "卷十四 十二诸侯年表 第二",
+          "file": "texts/shiji/014.json",
+          "chars": 16726
+        },
+        {
+          "id": "015",
+          "title": "卷十五 六国年表 第三",
+          "file": "texts/shiji/015.json",
+          "chars": 9037
+        },
+        {
+          "id": "016",
+          "title": "卷十六 秦楚之际月表 第四",
+          "file": "texts/shiji/016.json",
+          "chars": 3719
+        },
+        {
+          "id": "017",
+          "title": "卷十七 汉兴以来诸侯王年表　第五",
+          "file": "texts/shiji/017.json",
+          "chars": 5888
+        },
+        {
+          "id": "018",
+          "title": "高祖功臣侯者年表〈第十八〉",
+          "file": "texts/shiji/018.json",
+          "chars": 13058
+        },
+        {
+          "id": "019",
+          "title": "惠景间侯者年表〈第十九〉",
+          "file": "texts/shiji/019.json",
+          "chars": 4914
+        },
+        {
+          "id": "020",
+          "title": "卷二十 建元以来侯者年表　第八",
+          "file": "texts/shiji/020.json",
+          "chars": 6772
+        },
+        {
+          "id": "021",
+          "title": "卷二十一 建元以来王子侯者年表　第九",
+          "file": "texts/shiji/021.json",
+          "chars": 4764
+        },
+        {
+          "id": "022",
+          "title": "卷二十二 汉兴以来将相名臣年表　第十",
+          "file": "texts/shiji/022.json",
+          "chars": 4682
+        },
+        {
+          "id": "023",
+          "title": "卷二十三礼书第一",
+          "file": "texts/shiji/023.json",
+          "chars": 2454
+        },
+        {
+          "id": "024",
+          "title": "卷二十四 乐书 第二",
+          "file": "texts/shiji/024.json",
+          "chars": 7049
+        },
+        {
+          "id": "025",
+          "title": "史记 (维基文库点校本)",
+          "file": "texts/shiji/025.json",
+          "chars": 2325
+        },
+        {
+          "id": "026",
+          "title": "卷二十六 历书 第四",
+          "file": "texts/shiji/026.json",
+          "chars": 1876
+        },
+        {
+          "id": "027",
+          "title": "史记 (维基文库点校本)",
+          "file": "texts/shiji/027.json",
+          "chars": 8265
+        },
+        {
+          "id": "028",
+          "title": "卷二十八 封禅书 第六",
+          "file": "texts/shiji/028.json",
+          "chars": 10977
+        },
+        {
+          "id": "029",
+          "title": "卷二十九 河渠书 第七",
+          "file": "texts/shiji/029.json",
+          "chars": 1716
+        },
+        {
+          "id": "030",
+          "title": "卷三十 平准书 第八",
+          "file": "texts/shiji/030.json",
+          "chars": 5478
+        },
+        {
+          "id": "031",
+          "title": "卷三十一 吴太伯世家 第一",
+          "file": "texts/shiji/031.json",
+          "chars": 3841
+        },
+        {
+          "id": "032",
+          "title": "卷三十二 齐太公世家 第二",
+          "file": "texts/shiji/032.json",
+          "chars": 7285
+        },
+        {
+          "id": "033",
+          "title": "鲁周公世家 第三",
+          "file": "texts/shiji/033.json",
+          "chars": 5827
+        },
+        {
+          "id": "034",
+          "title": "卷三十四 燕召公世家 第四",
+          "file": "texts/shiji/034.json",
+          "chars": 2640
+        },
+        {
+          "id": "035",
+          "title": "卷三十五 管蔡世家 第五",
+          "file": "texts/shiji/035.json",
+          "chars": 2549
+        },
+        {
+          "id": "036",
+          "title": "卷三十六 陈杞世家 第六",
+          "file": "texts/shiji/036.json",
+          "chars": 2475
+        },
+        {
+          "id": "037",
+          "title": "卷三十七 卫康叔世家第七",
+          "file": "texts/shiji/037.json",
+          "chars": 3449
+        },
+        {
+          "id": "038",
+          "title": "宋微子世家 第八",
+          "file": "texts/shiji/038.json",
+          "chars": 4275
+        },
+        {
+          "id": "039",
+          "title": "卷三十九 晋世家 第九",
+          "file": "texts/shiji/039.json",
+          "chars": 12289
+        },
+        {
+          "id": "040",
+          "title": "卷四十 楚世家 第十",
+          "file": "texts/shiji/040.json",
+          "chars": 10738
+        },
+        {
+          "id": "041",
+          "title": "卷四十一 越王勾践世家 第十一",
+          "file": "texts/shiji/041.json",
+          "chars": 3777
+        },
+        {
+          "id": "042",
+          "title": "卷四十二 郑世家 第十二",
+          "file": "texts/shiji/042.json",
+          "chars": 4762
+        },
+        {
+          "id": "043",
+          "title": "卷四十三 赵世家 第十三",
+          "file": "texts/shiji/043.json",
+          "chars": 11502
+        },
+        {
+          "id": "044",
+          "title": "史记 (维基文库点校本)",
+          "file": "texts/shiji/044.json",
+          "chars": 4532
+        },
+        {
+          "id": "045",
+          "title": "卷四十五 韩世家 第十五",
+          "file": "texts/shiji/045.json",
+          "chars": 2472
+        },
+        {
+          "id": "046",
+          "title": "卷四十六 田敬仲完世家 第十六",
+          "file": "texts/shiji/046.json",
+          "chars": 5838
+        },
+        {
+          "id": "047",
+          "title": "卷四十七 孔子世家 第十七",
+          "file": "texts/shiji/047.json",
+          "chars": 7466
+        },
+        {
+          "id": "048",
+          "title": "卷四十八 陈涉世家 第十八",
+          "file": "texts/shiji/048.json",
+          "chars": 2230
+        },
+        {
+          "id": "049",
+          "title": "卷四十九 外戚世家 第十九",
+          "file": "texts/shiji/049.json",
+          "chars": 4144
+        },
+        {
+          "id": "050",
+          "title": "卷五十 楚元王世家 第二十",
+          "file": "texts/shiji/050.json",
+          "chars": 821
+        },
+        {
+          "id": "051",
+          "title": "卷五十一 荆燕世家 第二十一",
+          "file": "texts/shiji/051.json",
+          "chars": 1140
+        },
+        {
+          "id": "052",
+          "title": "卷五十二 齐悼惠王世家 第二十二",
+          "file": "texts/shiji/052.json",
+          "chars": 3633
+        },
+        {
+          "id": "053",
+          "title": "卷五十三　萧相国世家第二十三",
+          "file": "texts/shiji/053.json",
+          "chars": 1888
+        },
+        {
+          "id": "054",
+          "title": "卷五十四 曹相国世家 第二十四",
+          "file": "texts/shiji/054.json",
+          "chars": 2011
+        },
+        {
+          "id": "055",
+          "title": "卷五十五 留侯世家 第二十五",
+          "file": "texts/shiji/055.json",
+          "chars": 4011
+        },
+        {
+          "id": "056",
+          "title": "卷五十六 陈丞相世家 第二十六",
+          "file": "texts/shiji/056.json",
+          "chars": 3552
+        },
+        {
+          "id": "057",
+          "title": "卷五十七 绛侯周勃世家 第二十七",
+          "file": "texts/shiji/057.json",
+          "chars": 2821
+        },
+        {
+          "id": "058",
+          "title": "卷五十八 梁孝王世家 第二十八",
+          "file": "texts/shiji/058.json",
+          "chars": 3174
+        },
+        {
+          "id": "059",
+          "title": "卷五十九 五宗世家 第二十九",
+          "file": "texts/shiji/059.json",
+          "chars": 2456
+        },
+        {
+          "id": "060",
+          "title": "卷六十 三王世家 第三十",
+          "file": "texts/shiji/060.json",
+          "chars": 4071
+        },
+        {
+          "id": "061",
+          "title": "卷六十一 伯夷列传 第一",
+          "file": "texts/shiji/061.json",
+          "chars": 793
+        },
+        {
+          "id": "062",
+          "title": "卷六十二 管晏列传 第二",
+          "file": "texts/shiji/062.json",
+          "chars": 1030
+        },
+        {
+          "id": "063",
+          "title": "卷六十三 老子韩非列传 第三",
+          "file": "texts/shiji/063.json",
+          "chars": 1251
+        },
+        {
+          "id": "064",
+          "title": "卷六十四 司马穰苴列传 第四",
+          "file": "texts/shiji/064.json",
+          "chars": 772
+        },
+        {
+          "id": "065",
+          "title": "卷六十五 孙子吴起列传 第五",
+          "file": "texts/shiji/065.json",
+          "chars": 2274
+        },
+        {
+          "id": "066",
+          "title": "卷六十六 伍子胥列传 第六",
+          "file": "texts/shiji/066.json",
+          "chars": 3203
+        },
+        {
+          "id": "067",
+          "title": "卷六十七 仲尼弟子列传 第七",
+          "file": "texts/shiji/067.json",
+          "chars": 5385
+        },
+        {
+          "id": "068",
+          "title": "卷六十八 商君列传 第八",
+          "file": "texts/shiji/068.json",
+          "chars": 2749
+        },
+        {
+          "id": "069",
+          "title": "卷六十九 苏秦列传 第九",
+          "file": "texts/shiji/069.json",
+          "chars": 6878
+        },
+        {
+          "id": "070",
+          "title": "卷七十 张仪列传 第十",
+          "file": "texts/shiji/070.json",
+          "chars": 6950
+        },
+        {
+          "id": "071",
+          "title": "卷七十一 樗里子甘茂列传 第十一",
+          "file": "texts/shiji/071.json",
+          "chars": 3244
+        },
+        {
+          "id": "072",
+          "title": "卷七十二 穰侯列传 第十二",
+          "file": "texts/shiji/072.json",
+          "chars": 1775
+        },
+        {
+          "id": "073",
+          "title": "卷七十三 白起王翦列传 第十三",
+          "file": "texts/shiji/073.json",
+          "chars": 2605
+        },
+        {
+          "id": "074",
+          "title": "卷七十四 孟子荀卿列传 第十四",
+          "file": "texts/shiji/074.json",
+          "chars": 1457
+        },
+        {
+          "id": "075",
+          "title": "卷七十五 孟尝君列传 第十五",
+          "file": "texts/shiji/075.json",
+          "chars": 3686
+        },
+        {
+          "id": "076",
+          "title": "卷七十六 平原君虞卿列传 第十六",
+          "file": "texts/shiji/076.json",
+          "chars": 3467
+        },
+        {
+          "id": "077",
+          "title": "卷七十七 魏公子列传 第十七",
+          "file": "texts/shiji/077.json",
+          "chars": 2716
+        },
+        {
+          "id": "078",
+          "title": "卷七十八 春申君列传 第十八",
+          "file": "texts/shiji/078.json",
+          "chars": 1915
+        },
+        {
+          "id": "079",
+          "title": "卷七十九 范睢蔡泽列传 第十九",
+          "file": "texts/shiji/079.json",
+          "chars": 7141
+        },
+        {
+          "id": "080",
+          "title": "卷八十 乐毅列传 第二十",
+          "file": "texts/shiji/080.json",
+          "chars": 1409
+        },
+        {
+          "id": "081",
+          "title": "卷八十一 廉颇蔺相如列传 第二十一",
+          "file": "texts/shiji/081.json",
+          "chars": 3778
+        },
+        {
+          "id": "082",
+          "title": "卷八十二 田单列传 第二十二",
+          "file": "texts/shiji/082.json",
+          "chars": 1116
+        },
+        {
+          "id": "083",
+          "title": "卷八十三 鲁仲连邹阳列传 第二十三",
+          "file": "texts/shiji/083.json",
+          "chars": 1814
+        },
+        {
+          "id": "084",
+          "title": "卷八十四 屈原贾生列传 第二十四",
+          "file": "texts/shiji/084.json",
+          "chars": 3335
+        },
+        {
+          "id": "085",
+          "title": "卷八十五 吕不韦列传 第二十五",
+          "file": "texts/shiji/085.json",
+          "chars": 1816
+        },
+        {
+          "id": "086",
+          "title": "卷八十六 刺客列传 第二十六",
+          "file": "texts/shiji/086.json",
+          "chars": 5702
+        },
+        {
+          "id": "087",
+          "title": "卷八十七 李斯列传 第二十七",
+          "file": "texts/shiji/087.json",
+          "chars": 5723
+        },
+        {
+          "id": "088",
+          "title": "卷八十八 蒙恬列传 第二十八",
+          "file": "texts/shiji/088.json",
+          "chars": 1663
+        },
+        {
+          "id": "089",
+          "title": "卷八十九 张耳陈餘列传 第二十九",
+          "file": "texts/shiji/089.json",
+          "chars": 4282
+        },
+        {
+          "id": "090",
+          "title": "卷九十 魏豹彭越列传 第三十",
+          "file": "texts/shiji/090.json",
+          "chars": 1553
+        },
+        {
+          "id": "091",
+          "title": "卷九十一 黥布列传 第三十一",
+          "file": "texts/shiji/091.json",
+          "chars": 2734
+        },
+        {
+          "id": "092",
+          "title": "淮阴侯列传〈第九十二〉",
+          "file": "texts/shiji/092.json",
+          "chars": 6155
+        },
+        {
+          "id": "093",
+          "title": "卷九十三 韩信卢绾列传 第三十三",
+          "file": "texts/shiji/093.json",
+          "chars": 2711
+        },
+        {
+          "id": "094",
+          "title": "卷九十四 田儋列传 第三十四",
+          "file": "texts/shiji/094.json",
+          "chars": 1740
+        },
+        {
+          "id": "095",
+          "title": "卷九十五 樊郦滕灌列传 第三十五",
+          "file": "texts/shiji/095.json",
+          "chars": 4623
+        },
+        {
+          "id": "096",
+          "title": "卷九十六 张丞相列传 第三十六",
+          "file": "texts/shiji/096.json",
+          "chars": 3765
+        },
+        {
+          "id": "097",
+          "title": "卷九十七 郦生陆贾列传 第三十七",
+          "file": "texts/shiji/097.json",
+          "chars": 4044
+        },
+        {
+          "id": "098",
+          "title": "卷九十八 傅靳蒯成列传 第三十八",
+          "file": "texts/shiji/098.json",
+          "chars": 1104
+        },
+        {
+          "id": "099",
+          "title": "卷九十九 刘敬叔孙通列传 第三十九",
+          "file": "texts/shiji/099.json",
+          "chars": 2969
+        },
+        {
+          "id": "100",
+          "title": "卷一百 季布栾布列传 第四十",
+          "file": "texts/shiji/100.json",
+          "chars": 1653
+        },
+        {
+          "id": "101",
+          "title": "卷一百零一 袁盎鼂错列传 第四十一",
+          "file": "texts/shiji/101.json",
+          "chars": 3040
+        },
+        {
+          "id": "102",
+          "title": "卷一百零二 张释之冯唐列传 第四十二",
+          "file": "texts/shiji/102.json",
+          "chars": 2038
+        },
+        {
+          "id": "103",
+          "title": "卷一百零三 万石张叔列传 第四十三",
+          "file": "texts/shiji/103.json",
+          "chars": 2311
+        },
+        {
+          "id": "104",
+          "title": "卷一百零四 田叔列传 第四十四",
+          "file": "texts/shiji/104.json",
+          "chars": 2246
+        },
+        {
+          "id": "105",
+          "title": "卷一百零五 扁鹊仓公列传 第四十五",
+          "file": "texts/shiji/105.json",
+          "chars": 4154
+        },
+        {
+          "id": "106",
+          "title": "卷一百零六 吴王濞列传 第四十六",
+          "file": "texts/shiji/106.json",
+          "chars": 4400
+        },
+        {
+          "id": "107",
+          "title": "卷一百零七 魏其武安侯列传 第四十七",
+          "file": "texts/shiji/107.json",
+          "chars": 3860
+        },
+        {
+          "id": "108",
+          "title": "卷一百零八 韩长孺列传 第四十八",
+          "file": "texts/shiji/108.json",
+          "chars": 2311
+        },
+        {
+          "id": "109",
+          "title": "卷一百零九 李将军列传 第四十九",
+          "file": "texts/shiji/109.json",
+          "chars": 3114
+        },
+        {
+          "id": "110",
+          "title": "卷一百一十 匈奴列传 第五十",
+          "file": "texts/shiji/110.json",
+          "chars": 9122
+        },
+        {
+          "id": "111",
+          "title": "卷一百一十一 卫将军骠骑列传 第五十一",
+          "file": "texts/shiji/111.json",
+          "chars": 5978
+        },
+        {
+          "id": "112",
+          "title": "卷一百一十二 平津侯主父列传 第五十二",
+          "file": "texts/shiji/112.json",
+          "chars": 2601
+        },
+        {
+          "id": "113",
+          "title": "卷一百一十三 南越列传 第五十三",
+          "file": "texts/shiji/113.json",
+          "chars": 2561
+        },
+        {
+          "id": "114",
+          "title": "卷一百一十四 东越列传 第五十四",
+          "file": "texts/shiji/114.json",
+          "chars": 1345
+        },
+        {
+          "id": "115",
+          "title": "卷一百一十五 朝鲜列传 第五十五",
+          "file": "texts/shiji/115.json",
+          "chars": 1170
+        },
+        {
+          "id": "116",
+          "title": "卷一百一十六 西南夷列传 第五十六",
+          "file": "texts/shiji/116.json",
+          "chars": 1389
+        },
+        {
+          "id": "117",
+          "title": "卷一百一十七 司马相如列传 第五十七",
+          "file": "texts/shiji/117.json",
+          "chars": 1830
+        },
+        {
+          "id": "118",
+          "title": "卷一百一十八 淮南衡山列传 第五十八",
+          "file": "texts/shiji/118.json",
+          "chars": 7102
+        },
+        {
+          "id": "119",
+          "title": "卷一百一十九 循吏列传 第五十九",
+          "file": "texts/shiji/119.json",
+          "chars": 944
+        },
+        {
+          "id": "120",
+          "title": "卷一百二十 汲郑列传 第六十",
+          "file": "texts/shiji/120.json",
+          "chars": 2555
+        },
+        {
+          "id": "121",
+          "title": "卷一百二十一 儒林列传 第六十一",
+          "file": "texts/shiji/121.json",
+          "chars": 3480
+        },
+        {
+          "id": "122",
+          "title": "卷一百二十二 酷吏列传 第六十二",
+          "file": "texts/shiji/122.json",
+          "chars": 6063
+        },
+        {
+          "id": "123",
+          "title": "卷一百二十三 大宛列传 第六十三",
+          "file": "texts/shiji/123.json",
+          "chars": 4868
+        },
+        {
+          "id": "124",
+          "title": "卷一百二十四 游侠列传　第六十四",
+          "file": "texts/shiji/124.json",
+          "chars": 2050
+        },
+        {
+          "id": "125",
+          "title": "卷一百二十五 佞幸列传 第六十五",
+          "file": "texts/shiji/125.json",
+          "chars": 990
+        },
+        {
+          "id": "126",
+          "title": "卷一二六 滑稽列传 第六十六",
+          "file": "texts/shiji/126.json",
+          "chars": 4848
+        },
+        {
+          "id": "127",
+          "title": "卷一百二十七 日者列传 第六十七",
+          "file": "texts/shiji/127.json",
+          "chars": 2201
+        },
+        {
+          "id": "128",
+          "title": "卷一百二十八　龟策列传第六十八",
+          "file": "texts/shiji/128.json",
+          "chars": 8470
+        },
+        {
+          "id": "129",
+          "title": "卷一百二十九　货殖列传 第六十九",
+          "file": "texts/shiji/129.json",
+          "chars": 4873
+        },
+        {
+          "id": "130",
+          "title": "卷一百三十 太史公自序 第七十",
+          "file": "texts/shiji/130.json",
+          "chars": 6900
+        }
+      ],
+      "chapter_count": 130,
+      "chars": 547969,
+      "title_en": ""
+    },
+    {
+      "id": "xinjing",
+      "category": "fojing",
+      "title": "般若波罗蜜多心经 (玄奘)",
+      "title_ru": "Сутра сердца",
+      "author": "玄奘 译",
+      "author_ru": "перевод Сюаньцзана",
+      "dynasty": "唐",
+      "description_ru": "Короткая сутра праджняпарамиты в переводе Сюаньцзана: 260 иероглифов о пустоте и освобождении.",
+      "source": "https://zh.wikisource.org/wiki/%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E5%A4%9A%E5%BF%83%E7%B6%93_%28%E7%8E%84%E5%A5%98%29",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "般若波罗蜜多心经 (玄奘)",
+          "file": "texts/xinjing/001.json",
+          "chars": 260
+        }
+      ],
+      "chapter_count": 1,
+      "chars": 260,
+      "title_en": ""
+    },
+    {
+      "id": "liezi",
+      "category": "zhexue",
+      "title": "列子",
+      "title_en": "Liezi",
+      "title_ru": "",
+      "author": "",
+      "author_ru": "",
+      "dynasty": "",
+      "description_ru": "",
+      "source": "https://zh.wikisource.org/wiki/%E5%88%97%E5%AD%90",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "天瑞篇",
+          "file": "texts/liezi/001.json",
+          "chars": 3031
+        },
+        {
+          "id": "002",
+          "title": "黄帝篇",
+          "file": "texts/liezi/002.json",
+          "chars": 5347
+        },
+        {
+          "id": "003",
+          "title": "周穆王篇",
+          "file": "texts/liezi/003.json",
+          "chars": 2689
+        },
+        {
+          "id": "004",
+          "title": "仲尼篇",
+          "file": "texts/liezi/004.json",
+          "chars": 3231
+        },
+        {
+          "id": "005",
+          "title": "汤问篇",
+          "file": "texts/liezi/005.json",
+          "chars": 4821
+        },
+        {
+          "id": "006",
+          "title": "力命篇",
+          "file": "texts/liezi/006.json",
+          "chars": 2999
+        },
+        {
+          "id": "007",
+          "title": "杨朱篇",
+          "file": "texts/liezi/007.json",
+          "chars": 4040
+        },
+        {
+          "id": "008",
+          "title": "说符篇",
+          "file": "texts/liezi/008.json",
+          "chars": 4545
+        }
+      ],
+      "chapter_count": 8,
+      "chars": 30703
+    },
+    {
+      "id": "taishanglaojunkaitianjing",
+      "category": "daojiao",
+      "title": "太上老君開天經",
+      "title_en": "Taishang Laojun Kaitian Jing",
+      "title_ru": "",
+      "author": "",
+      "author_ru": "",
+      "dynasty": "",
+      "description_ru": "",
+      "source": "https://zh.wikisource.org/wiki/%E5%A4%AA%E4%B8%8A%E8%80%81%E5%90%9B%E9%96%8B%E5%A4%A9%E7%B6%93",
+      "chapters": [
+        {
+          "id": "001",
+          "title": "太上老君開天經",
+          "file": "texts/taishanglaojunkaitianjing/001.json",
+          "chars": 1933
+        }
+      ],
+      "chapter_count": 1,
+      "chars": 1933
+    }
+  ]
+}

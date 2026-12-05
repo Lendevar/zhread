@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zhread — чтение по-китайски</title>
+  <meta name="description" content="Китайская классика со словарём по нажатию, карточками слов и тренажёрами.">
+  <meta name="theme-color" content="#f6f2e9">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@400;700&family=ZCOOL+XiaoWei&display=swap">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/library.css">
+  <link rel="stylesheet" href="./css/text.css">
+  <link rel="stylesheet" href="./css/reader.css">
+  <link rel="stylesheet" href="./css/card.css">
+  <link rel="stylesheet" href="./css/about.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <header class="app-header" id="app-header">
+    <a class="brand" href="#/" aria-label="Zhread, главная">
+      <span class="brand-mark" aria-hidden="true">读</span>
+      <span class="brand-text">Zhread</span>
+    </a>
+    <div class="header-tools" id="reader-tools" hidden></div>
+    <button
+      class="header-tools-toggle"
+      id="reader-tools-toggle"
+      type="button"
+      aria-label="Настройки чтения"
+      aria-controls="reader-tools"
+      aria-expanded="false"
+      hidden
+    >Аа</button>
+  </header>
+
+  <main id="app" class="app-main">
+    <p class="loading">Загрузка каталога…</p>
+  </main>
+
+  <footer class="app-footer">
+    <a href="#/about">О проекте, источники и лицензии</a>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Для чтения нужен JavaScript.</p>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,158 @@
+/* Zhread: text page and chapter list. */
+.text-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.text-head h1 {
+  margin: 0;
+  font-family: var(--font-han);
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.text-subtitle {
+  margin: var(--space-1) 0 0;
+  font-size: 1.05rem;
+}
+
+.text-meta {
+  margin: var(--space-2) 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.text-source {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.text-source a {
+  color: var(--accent);
+}
+
+.chapter-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.chapter-row {
+  border-top: 1px solid var(--line);
+}
+
+.chapter-row:first-child {
+  border-top: 0;
+}
+
+.chapter-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-4);
+  text-decoration: none;
+}
+
+.chapter-link:hover {
+  background: var(--surface-2);
+}
+
+.chapter-link.is-read {
+  background: var(--read-bg);
+}
+
+.text-resume {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  max-width: 100%;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.text-resume-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-han);
+}
+
+.text-resume-label {
+  font-weight: 700;
+}
+
+.text-resume-percent {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.chapter-index {
+  flex: 0 0 2.5rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+}
+
+.chapter-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.chapter-title {
+  margin: 0;
+  font-family: var(--font-han);
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.chapter-chars {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.text-note {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .chapter-link {
+    padding-inline: var(--space-5);
+  }
+}
